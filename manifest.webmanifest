@@ -1,0 +1,23 @@
+{
+  "name": "Wärmestrahlung — Physik-Referat",
+  "short_name": "Physik-Referat",
+  "description": "Präsentation für die 6. Klasse (Gymnasium): Wärmestrahlung (Strahlung ohne Medium) mit Experiment und Live-Simulationen.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#040d15",
+  "theme_color": "#06141f",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
